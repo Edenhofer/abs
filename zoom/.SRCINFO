@@ -1,6 +1,6 @@
 pkgbase = zoom
 	pkgdesc = Video Conferencing and Web Conferencing Service
-	pkgver = 7.1.0
+	pkgver = 7.2.5
 	pkgrel = 1
 	url = https://zoom.us/
 	arch = x86_64
@@ -41,7 +41,7 @@ pkgbase = zoom
 	replaces = zoom-libs-bin
 	replaces = zoom-libs
 	options = !strip
-	source = zoom-7.1.0.3715_orig_x86_64.pkg.tar.xz::https://zoom.us/client/7.1.0.3715/zoom_x86_64.pkg.tar.xz
-	sha512sums = df795f55bcfbd26c1a6c2cc79dc6a251f9011ca097efcd43f75422652e0ee0f017539f8624aa7e51b7092b66962f24e32454a69c93b7faaaaea8f01b6c4b4463
+	source = zoom-7.2.5.6661_orig_x86_64.pkg.tar.xz::https://zoom.us/client/7.2.5.6661/zoom_x86_64.pkg.tar.xz
+	sha512sums = 7f71d2ac6ab3e70365f596cdb9436ce61eb68d1070a42471b1ff1b758acc1906c73071843565887fef3a3190aeb64837ef8ad5293fad447b984a8e7aeb1f0a58
 
 pkgname = zoom
